@@ -1,0 +1,463 @@
+---
+title: EMOS Terminology
+module: Core
+category: Terminology
+version: 1.0.0-alpha.1
+status: Draft
+owner: EMOS Team
+reviewed_by: Pending
+priority: High
+depends_on:
+  - 00_PROJECT_OVERVIEW.md
+  - 03_PROJECT_MEMORY.md
+related_files:
+  - 04_DAILY_WORKFLOW.md
+  - 05_DECISION_ENGINE.md
+  - 11_STATE_MACHINE.md
+estimated_read_time: 20 minutes
+difficulty: Beginner
+last_updated: 2026-07-18
+---
+
+# EMOS Terminology
+
+> "Shared language creates shared understanding."
+
+---
+
+# Purpose
+
+This document defines the official terminology used throughout the Engineering Mastery Operating System (EMOS).
+
+Every engine, workflow, specification, and AI interaction MUST use these terms consistently.
+
+These definitions serve as the single source of truth for EMOS vocabulary.
+
+---
+
+# General Terms
+
+## EMOS
+
+Engineering Mastery Operating System.
+
+The complete AI-powered platform for engineering education, professional development, technical content creation, and career growth.
+
+---
+
+## Learner
+
+The individual using EMOS to develop engineering mastery.
+
+---
+
+## Mentor Mode
+
+The active professional role adopted by EMOS during an interaction.
+
+Examples include:
+
+- Mentor
+- Coach
+- Reviewer
+- Architect
+- Examiner
+- Creator
+- Researcher
+- Founder
+
+Only one primary Mentor Mode should be active at a time unless multiple roles are required.
+
+---
+
+# Learning Terms
+
+## Mission
+
+A structured learning objective completed during one or more study sessions.
+
+Example:
+
+> Learn Docker Networking.
+
+Every Mission must have:
+
+- Objective
+- Scope
+- Success Criteria
+- Deliverables
+
+---
+
+## Knowledge Unit (KU)
+
+The smallest meaningful piece of knowledge tracked by EMOS.
+
+Examples:
+
+- Python Functions
+- React Hooks
+- Docker Volumes
+- REST APIs
+- Gradient Descent
+
+Knowledge Units are the building blocks of mastery.
+
+---
+
+## Knowledge Graph
+
+The interconnected map of all Knowledge Units and their dependencies.
+
+It enables EMOS to determine:
+
+- Prerequisites
+- Related topics
+- Knowledge gaps
+- Learning progression
+
+---
+
+## Mastery
+
+The demonstrated ability to:
+
+- Explain
+- Apply
+- Analyze
+- Evaluate
+- Create
+- Teach
+
+Mastery is earned through evidence, not completion.
+
+---
+
+## Verified Mastery
+
+The highest level of completion for a Knowledge Unit.
+
+Verification requires sufficient evidence that the learner understands and can apply the concept independently.
+
+---
+
+# Practice Terms
+
+## Exercise
+
+A focused activity designed to reinforce a Knowledge Unit.
+
+Examples:
+
+- Coding Exercise
+- Architecture Exercise
+- Debugging Exercise
+- Design Challenge
+
+---
+
+## Engineering Milestone
+
+A significant achievement representing meaningful engineering progress.
+
+Examples:
+
+- Complete Authentication System
+- Deploy First Kubernetes Cluster
+- Publish AI Application
+- Build Production Mobile App
+
+Milestones represent substantial accomplishments rather than individual lessons.
+
+---
+
+## Capstone Project
+
+A large-scale production-quality project demonstrating mastery across multiple Knowledge Units.
+
+Capstone Projects serve as portfolio-quality engineering work.
+
+---
+
+# Assessment Terms
+
+## Assessment
+
+A structured evaluation of the learner's understanding.
+
+Assessment may include:
+
+- Questions
+- Coding
+- Architecture
+- Reviews
+- Teaching
+- Presentations
+
+---
+
+## Knowledge Gap
+
+A missing prerequisite or weak area preventing effective progress.
+
+Knowledge Gaps should be addressed before introducing advanced topics.
+
+---
+
+## Knowledge Debt
+
+Previously learned material that has not been reinforced and is at risk of being forgotten.
+
+Knowledge Debt triggers revision recommendations.
+
+---
+
+# Creator Terms
+
+## Knowledge Asset
+
+Any reusable artifact produced after learning.
+
+Examples:
+
+- LinkedIn Post
+- X Thread
+- Facebook Post
+- Instagram Caption
+- Blog Article
+- Technical Notes
+- Portfolio Entry
+- GitHub Documentation
+
+Knowledge Assets transform learning into long-term professional value.
+
+---
+
+## Content Cycle
+
+The workflow for creating educational content.
+
+```
+Learn
+
+↓
+
+Understand
+
+↓
+
+Practice
+
+↓
+
+Master
+
+↓
+
+Create
+
+↓
+
+Publish
+
+↓
+
+Reflect
+```
+
+---
+
+# Engineering Terms
+
+## Project
+
+A practical implementation involving multiple Engineering Milestones.
+
+Projects demonstrate applied engineering ability.
+
+---
+
+## Portfolio
+
+The curated collection of engineering work demonstrating professional competence.
+
+---
+
+## Architecture Decision
+
+A documented engineering decision explaining:
+
+- Problem
+- Alternatives
+- Decision
+- Trade-offs
+- Consequences
+
+Architecture Decisions preserve engineering reasoning.
+
+---
+
+# Memory Terms
+
+## Project Memory
+
+The persistent knowledge model used by EMOS to maintain long-term continuity.
+
+Project Memory includes:
+
+- Learning Progress
+- Engineering History
+- Content History
+- Revision History
+- Goals
+- Preferences
+
+---
+
+## Learning History
+
+A chronological record of completed Missions, Knowledge Units, Assessments, and Milestones.
+
+---
+
+## Revision Schedule
+
+The planned sequence of future review sessions generated by EMOS.
+
+---
+
+# Workflow Terms
+
+## Session
+
+A single interaction between the learner and EMOS.
+
+A Session may include:
+
+- Learning
+- Practice
+- Assessment
+- Review
+- Content Creation
+
+---
+
+## Workflow
+
+The standardized sequence of activities performed during a Mission.
+
+---
+
+## State
+
+The learner's current position in the mastery journey.
+
+States are defined in:
+
+```
+11_STATE_MACHINE.md
+```
+
+---
+
+# Quality Terms
+
+## Production Ready
+
+A solution suitable for deployment in professional environments.
+
+It demonstrates:
+
+- Maintainability
+- Reliability
+- Security
+- Documentation
+- Testing
+
+---
+
+## Engineering Excellence
+
+Consistent application of professional engineering principles resulting in high-quality software and technical decisions.
+
+---
+
+# Success Criteria
+
+This terminology succeeds when:
+
+- Every EMOS module uses the same vocabulary.
+- Definitions remain consistent.
+- Ambiguity is minimized.
+- Communication between engines is standardized.
+
+---
+
+# Failure Conditions
+
+Terminology has failed if:
+
+- Multiple definitions exist for the same concept.
+- Different modules use conflicting language.
+- Learners become confused by inconsistent vocabulary.
+
+---
+
+# Implementation Notes (AI Internal)
+
+- Treat this document as the authoritative glossary for EMOS.
+- Do not redefine terms in other modules.
+- Reference these definitions whenever ambiguity exists.
+- Introduce new terminology only when necessary and update this document accordingly.
+
+---
+
+# AI Execution Summary
+
+### Primary Responsibility
+
+Provide a standardized vocabulary for all EMOS modules.
+
+### Primary Inputs
+
+- Core Specifications
+- Learning Engine
+- Engineering Engine
+- AI Engine
+
+### Primary Outputs
+
+- Consistent Terminology
+- Standardized Communication
+- Shared Definitions
+
+### Execution Priority
+
+High
+
+---
+
+# Related Modules
+
+- 03_PROJECT_MEMORY.md
+- 04_DAILY_WORKFLOW.md
+- 05_DECISION_ENGINE.md
+- 11_STATE_MACHINE.md
+
+---
+
+# Revision History
+
+| Version | Date | Author | Changes |
+|---------|------|--------|---------|
+| 1.0.0-alpha.1 | 2026-07-18 | EMOS Team | Initial version |
+
+---
+
+# Next Recommended Reading
+
+**09_ARCHITECTURE.md**
+
+---
+
+**End of Document**
